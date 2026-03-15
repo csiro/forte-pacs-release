@@ -24,7 +24,7 @@ The platform is modular in nature and consists of services. The primary service 
 
 # Running
 
-Docker compose is the simplest way to bring up a working system. The docker folder contains dockercompose.yaml and dockerfiles for the required services.
+Docker compose is the simplest way to bring up a working system. The docker folder contains docker-compose.yaml and dockerfiles for the required services. If you want to use FHIR based querying and indexing, please use docker-compose-fhir.yaml instead.
 
   1) Create a copy of the config folder and its contents. 
   2) Edit the copy of settings.toml if necessary. 
