@@ -42,7 +42,7 @@ There are a few things missing/untested from the current implementation as well 
 * DICOM Video support is untested.
 * DICOM Whole Slide Image support has been briefly tested with Slim viewer (https://github.com/ImagingDataCommons/slim).
 * For image data, we are strongly considering the decrecation of palatte color support. Any incoming data to STOW would be converted to RGB.
-* Data is not stored directly as a PS31.0 file. This means that there will almost certainly be no binary no exact binary compatibility between data that is received and a response containing said data. In particular, see next re: charset.
+* Data is not stored directly as a PS31.0 file. This means that there will almost certainly be no exact binary compatibility between data that is received and a response containing said data. In particular, see next re: charset.
 * Charset handling is limited. If the content type of a response is application/dicom+json or application/dicom+xml then the response will be encoded in ISO_IR 192/UTF-8. If the response is application/dicom ( that is PS3.10 binary), then the content will be encoded in the specific charset of the original dataset if one was present. Otherwise it will default to ISO_IR 192/UTF-8 and not ISO_IR_6 / ASCII.
 * Support for rendering and thumbnail is limited and only implementation is for instance based rendering. Currently 3d rendering and mpr is not implemented but the routes exists and return 501.
 
